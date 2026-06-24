@@ -4,4 +4,4 @@ set -e
 
 cp .env.development .env
 
-react-native run-ios --mode Debug --simulator="iPhone 15 Pro Max" --scheme development.debug
+npm exec -- react-native run-ios --mode Debug --simulator="iPhone 15 Pro Max" --scheme development.debug

@@ -2,4 +2,4 @@
 
 set -e
 
-react-native start
+npm start
